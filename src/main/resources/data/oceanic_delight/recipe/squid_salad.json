@@ -1,0 +1,22 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "category":  "misc",
+    "ingredients":  [
+                        {
+                            "item":  "oceanic_delight:sea_grape"
+                        },
+                        {
+                            "tag":  "c:tentacles"
+                        },
+                        {
+                            "tag":  "c:crops/cabbage"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        }
+                    ],
+    "result":  {
+                   "count":  1,
+                   "id":  "oceanic_delight:squid_salad"
+               }
+}

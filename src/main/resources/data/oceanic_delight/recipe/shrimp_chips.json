@@ -1,0 +1,24 @@
+{
+    "type":  "farmersdelight:cooking",
+    "cookingtime":  100,
+    "experience":  1.0,
+    "ingredients":  [
+                        {
+                            "tag":  "c:shrimps"
+                        },
+                        {
+                            "tag":  "c:shrimps"
+                        },
+                        {
+                            "tag":  "c:foods/dough"
+                        },
+                        {
+                            "item":  "minecraft:sunflower"
+                        }
+                    ],
+    "recipe_book_tab":  "misc",
+    "result":  {
+                   "count":  4,
+                   "id":  "oceanic_delight:shrimp_chips"
+               }
+}

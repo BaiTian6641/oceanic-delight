@@ -1,0 +1,22 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "category":  "misc",
+    "ingredients":  [
+                        {
+                            "item":  "oceanic_delight:sea_grape"
+                        },
+                        {
+                            "item":  "oceanic_delight:sea_grape"
+                        },
+                        {
+                            "item":  "minecraft:sugar"
+                        },
+                        {
+                            "item":  "minecraft:glass_bottle"
+                        }
+                    ],
+    "result":  {
+                   "count":  1,
+                   "id":  "oceanic_delight:sea_grape_juice"
+               }
+}

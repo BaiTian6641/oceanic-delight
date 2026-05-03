@@ -1,0 +1,21 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "farmersdelight:fried_egg"
+                        },
+                        {
+                            "item":  "farmersdelight:fried_egg"
+                        },
+                        {
+                            "item":  "farmersdelight:cooked_rice"
+                        },
+                        {
+                            "item":  "minecraft:dried_kelp"
+                        }
+                    ],
+    "result":  {
+                   "count":  2,
+                   "id":  "oceanic_delight:egg_roll"
+               }
+}

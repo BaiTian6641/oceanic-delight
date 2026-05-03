@@ -1,0 +1,11 @@
+{
+  "parent": "oceanic_delight:custom/sponge_cake",
+  "textures": {
+    "all": "oceanic_delight:block/sponge_cake_top",
+    "particle": "oceanic_delight:block/sponge_cake_top",
+    "0": "oceanic_delight:block/sponge_cake_side",
+    "1": "oceanic_delight:block/sponge_cake_bottom",
+    "3": "oceanic_delight:block/sponge_cake_top"
+  },
+  "render_type": "cutout_mipped"
+}

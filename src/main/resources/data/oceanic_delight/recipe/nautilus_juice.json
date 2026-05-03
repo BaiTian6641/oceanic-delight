@@ -1,0 +1,23 @@
+{
+    "type":  "farmersdelight:cooking",
+    "container":  {
+                      "id":  "minecraft:nautilus_shell"
+                  },
+    "cookingtime":  200,
+    "experience":  3.0,
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:kelp"
+                        },
+                        {
+                            "item":  "minecraft:apple"
+                        },
+                        {
+                            "item":  "minecraft:sweet_berries"
+                        }
+                    ],
+    "recipe_book_tab":  "drinks",
+    "result":  {
+                   "id":  "oceanic_delight:nautilus_juice"
+               }
+}

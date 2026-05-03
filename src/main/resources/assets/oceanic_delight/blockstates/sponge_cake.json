@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "bites=0": {
+      "model": "oceanic_delight:block/sponge_cake"
+    },
+    "bites=1": {
+      "model": "oceanic_delight:block/sponge_cake_blockstate_blockstate_0"
+    },
+    "bites=2": {
+      "model": "oceanic_delight:block/sponge_cake_blockstate_blockstate_1"
+    },
+    "bites=3": {
+      "model": "oceanic_delight:block/sponge_cake_blockstate_blockstate_2"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "oceanic_delight:item/fishing_net"
+  }
+}

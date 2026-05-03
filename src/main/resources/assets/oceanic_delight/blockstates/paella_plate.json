@@ -1,0 +1,79 @@
+{
+  "variants": {
+    "facing=north,servings=0": {
+      "model": "oceanic_delight:block/paella_plate"
+    },
+    "facing=east,servings=0": {
+      "model": "oceanic_delight:block/paella_plate",
+      "y": 90
+    },
+    "facing=south,servings=0": {
+      "model": "oceanic_delight:block/paella_plate",
+      "y": 180
+    },
+    "facing=west,servings=0": {
+      "model": "oceanic_delight:block/paella_plate",
+      "y": 270
+    },
+    "facing=north,servings=1": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_0"
+    },
+    "facing=east,servings=1": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_0",
+      "y": 90
+    },
+    "facing=south,servings=1": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_0",
+      "y": 180
+    },
+    "facing=west,servings=1": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_0",
+      "y": 270
+    },
+    "facing=north,servings=2": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_1"
+    },
+    "facing=east,servings=2": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_1",
+      "y": 90
+    },
+    "facing=south,servings=2": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_1",
+      "y": 180
+    },
+    "facing=west,servings=2": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_1",
+      "y": 270
+    },
+    "facing=north,servings=3": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_2"
+    },
+    "facing=east,servings=3": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_2",
+      "y": 90
+    },
+    "facing=south,servings=3": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_2",
+      "y": 180
+    },
+    "facing=west,servings=3": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_2",
+      "y": 270
+    },
+    "facing=north,servings=4": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_3"
+    },
+    "facing=east,servings=4": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_3",
+      "y": 90
+    },
+    "facing=south,servings=4": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_3",
+      "y": 180
+    },
+    "facing=west,servings=4": {
+      "model": "oceanic_delight:block/paella_blockstates_blockstate_3",
+      "y": 270
+    }
+  }
+}

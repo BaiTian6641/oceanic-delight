@@ -1,0 +1,9 @@
+{
+  "forge:shrimps": "c:shrimps",
+  "forge:tentacles": "c:tentacles",
+  "forge:sea_pickles": "c:sea_pickles",
+  "forge:raw_fishes/cod": "c:foods/raw_cod",
+  "forge:raw_fishes": "c:foods/raw_fish",
+  "forge:cooked_chicken": "c:foods/cooked_chicken",
+  "forge:eggs": "c:eggs"
+}

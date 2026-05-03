@@ -1,0 +1,12 @@
+{
+    "type":  "minecraft:smoking",
+    "category":  "misc",
+    "experience":  1,
+    "cookingtime":  100,
+    "ingredient":  {
+                       "tag":  "oceanic_delight:squid_tentacles"
+                   },
+    "result":  {
+                   "id":  "oceanic_delight:grilled_squid_tentacles"
+               }
+}

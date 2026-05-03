@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "oceanic_delight:fishing_net"
+    },
+    "title": {
+      "translate": "advancements.hitting_villager_with_net.title"
+    },
+    "description": {
+      "translate": "advancements.hitting_villager_with_net.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "hit_villager": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "player": {
+          "equipment": {
+            "mainhand": {
+              "items": [
+                "oceanic_delight:fishing_net"
+              ]
+            }
+          }
+        },
+        "entity": {
+          "type": "minecraft:villager"
+        }
+      }
+    }
+  },
+  "parent": "farmersdelight:main/root"
+}

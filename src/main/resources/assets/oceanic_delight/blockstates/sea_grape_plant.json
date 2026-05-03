@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "position=0": {
+      "model": "oceanic_delight:block/sea_grape_plant"
+    },
+    "position=1": {
+      "model": "oceanic_delight:block/sea_grape_plant_blockstate_blockstate_0"
+    }
+  }
+}

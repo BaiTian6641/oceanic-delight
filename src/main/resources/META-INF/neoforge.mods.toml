@@ -1,0 +1,62 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT License"
+
+[[mods]]
+modId="oceanic_delight"
+version="${file.jarVersion}"
+displayName="Oceanic Delight"
+displayURL="https://legacy.curseforge.com/members/dariuszebaguette/projects"
+logoFile="logo.png"
+credits="Made With Love (and a bit of MCreator). NeoForge 1.21.1 port by Create Delight Aero team."
+authors="DariusZeBaguette"
+description='''A Farmer's Delight Add-On focused on the sea and beyond! Shrimps, fish eggs, pickles and more!'''
+
+[[dependencies.oceanic_delight]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.oceanic_delight]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.oceanic_delight]]
+    modId="farmersdelight"
+    type="required"
+    versionRange="[0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.oceanic_delight]]
+    modId="appleskin"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.oceanic_delight]]
+    modId="jeed"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.oceanic_delight]]
+    modId="delight"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.oceanic_delight]]
+    modId="jei"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"

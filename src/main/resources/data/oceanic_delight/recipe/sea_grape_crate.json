@@ -1,0 +1,18 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "misc",
+    "pattern":  [
+                    "aaa",
+                    "aaa",
+                    "aaa"
+                ],
+    "key":  {
+                "a":  {
+                          "item":  "oceanic_delight:sea_grape"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "id":  "oceanic_delight:sea_grape_crate"
+               }
+}

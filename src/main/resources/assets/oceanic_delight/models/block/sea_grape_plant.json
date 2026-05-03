@@ -1,0 +1,8 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "oceanic_delight:block/sea_grape_plant_upper",
+    "particle": "oceanic_delight:block/sea_grape_plant_upper"
+  },
+  "render_type": "cutout"
+}

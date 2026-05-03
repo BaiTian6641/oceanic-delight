@@ -1,0 +1,11 @@
+{
+  "parent": "oceanic_delight:custom/paella_plate_stage3",
+  "textures": {
+    "all": "oceanic_delight:block/paella_top",
+    "particle": "oceanic_delight:block/paella_top",
+    "2": "oceanic_delight:block/paella_bottom",
+    "3": "oceanic_delight:block/paella_top_empty",
+    "4": "oceanic_delight:block/paella_side"
+  },
+  "render_type": "cutout_mipped"
+}

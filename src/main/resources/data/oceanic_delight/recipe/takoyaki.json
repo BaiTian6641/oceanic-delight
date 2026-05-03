@@ -1,0 +1,24 @@
+{
+    "type":  "farmersdelight:cooking",
+    "cookingtime":  200,
+    "experience":  1.0,
+    "ingredients":  [
+                        {
+                            "tag":  "c:tentacles"
+                        },
+                        {
+                            "tag":  "c:foods/dough"
+                        },
+                        {
+                            "tag":  "c:eggs"
+                        },
+                        {
+                            "item":  "minecraft:kelp"
+                        }
+                    ],
+    "recipe_book_tab":  "misc",
+    "result":  {
+                   "count":  2,
+                   "id":  "oceanic_delight:takoyaki"
+               }
+}

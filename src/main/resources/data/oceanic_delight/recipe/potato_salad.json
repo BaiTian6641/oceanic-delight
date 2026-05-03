@@ -1,0 +1,24 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:potato"
+                        },
+                        {
+                            "item":  "minecraft:potato"
+                        },
+                        {
+                            "tag":  "c:sea_pickles"
+                        },
+                        {
+                            "tag":  "c:crops/cabbage"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        }
+                    ],
+    "result":  {
+                   "count":  1,
+                   "id":  "oceanic_delight:potato_salad"
+               }
+}

@@ -1,0 +1,11 @@
+{
+  "entries": [
+    "oceanic_delight:salmon_eggs_loot_modifier",
+    "oceanic_delight:salmon_eggs_shipwreck_loot_modifier",
+    "oceanic_delight:elder_eye_loot_modifier",
+    "oceanic_delight:squid_tentacles_loot_modifier",
+    "oceanic_delight:glow_squid_tentacles_loot_modifier",
+    "oceanic_delight:ancient_fish_eggs_loot_modifier"
+  ],
+  "replace": false
+}

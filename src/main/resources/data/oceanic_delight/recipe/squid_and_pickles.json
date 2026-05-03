@@ -1,0 +1,24 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "ingredients":  [
+                        {
+                            "item":  "oceanic_delight:grilled_squid_tentacles"
+                        },
+                        {
+                            "item":  "minecraft:baked_potato"
+                        },
+                        {
+                            "tag":  "c:sea_pickles"
+                        },
+                        {
+                            "tag":  "c:crops/onion"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        }
+                    ],
+    "result":  {
+                   "count":  1,
+                   "id":  "oceanic_delight:squid_and_pickles"
+               }
+}

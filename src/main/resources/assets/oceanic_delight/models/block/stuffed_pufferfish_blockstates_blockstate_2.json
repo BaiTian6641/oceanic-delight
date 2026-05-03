@@ -1,0 +1,9 @@
+{
+  "parent": "oceanic_delight:custom/stuffed_pufferfish_stage1",
+  "textures": {
+    "all": "oceanic_delight:block/stuffed_pufferfish_stage1",
+    "particle": "oceanic_delight:block/stuffed_pufferfish_particles",
+    "0": "oceanic_delight:block/stuffed_pufferfish_stage1"
+  },
+  "render_type": "cutout_mipped"
+}

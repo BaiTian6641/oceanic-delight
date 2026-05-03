@@ -1,0 +1,10 @@
+{
+  "parent": "oceanic_delight:custom/sea_grape_bulb",
+  "textures": {
+    "all": "oceanic_delight:block/sea_grape_bulb",
+    "particle": "oceanic_delight:block/sea_grape_bulb",
+    "1": "oceanic_delight:block/sea_grape_bulb",
+    "missing": "oceanic_delight:block/"
+  },
+  "render_type": "cutout"
+}

@@ -1,0 +1,24 @@
+{
+    "type":  "minecraft:crafting_shaped",
+    "category":  "misc",
+    "pattern":  [
+                    " aa",
+                    " ba",
+                    "c  "
+                ],
+    "key":  {
+                "a":  {
+                          "item":  "minecraft:string"
+                      },
+                "b":  {
+                          "item":  "minecraft:prismarine_crystals"
+                      },
+                "c":  {
+                          "item":  "minecraft:stick"
+                      }
+            },
+    "result":  {
+                   "count":  1,
+                   "id":  "oceanic_delight:fishing_net"
+               }
+}

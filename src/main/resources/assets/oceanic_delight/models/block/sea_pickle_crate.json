@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "oceanic_delight:block/crate_bottom",
+    "up": "oceanic_delight:block/sea_pickle_crate_top",
+    "north": "oceanic_delight:block/sea_pickle_crate_side",
+    "east": "oceanic_delight:block/sea_pickle_crate_side",
+    "south": "oceanic_delight:block/sea_pickle_crate_side",
+    "west": "oceanic_delight:block/sea_pickle_crate_side",
+    "particle": "oceanic_delight:block/crate_bottom"
+  },
+  "render_type": "solid"
+}

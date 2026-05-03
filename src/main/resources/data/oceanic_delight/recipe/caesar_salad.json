@@ -1,0 +1,25 @@
+{
+    "type":  "minecraft:crafting_shapeless",
+    "category":  "misc",
+    "ingredients":  [
+                        {
+                            "tag":  "c:crops/cabbage"
+                        },
+                        {
+                            "tag":  "c:foods/cooked_chicken"
+                        },
+                        {
+                            "tag":  "c:drinks/milk"
+                        },
+                        {
+                            "item":  "minecraft:bread"
+                        },
+                        {
+                            "item":  "minecraft:bowl"
+                        }
+                    ],
+    "result":  {
+                   "count":  1,
+                   "id":  "oceanic_delight:caesar_salad"
+               }
+}

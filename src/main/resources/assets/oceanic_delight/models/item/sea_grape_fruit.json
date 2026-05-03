@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "oceanic_delight:item/sea_grape"
+  },
+  "render_type": "translucent"
+}
